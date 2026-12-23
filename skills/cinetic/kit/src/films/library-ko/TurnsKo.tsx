@@ -272,13 +272,13 @@ const CollapsePillKo: React.FC = () => {
 
 // the line sits on open sky: the picture is laid lower and its own sky colour fills the top
 const sky = (
-  <AbsoluteFill style={{ background: '#F4EBDE' }}>
+  <AbsoluteFill style={{ background: '#F6ECE1' }}>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 250, height: 1080 }}><Pic src="flat" /></div>
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 248, height: 40, background: 'linear-gradient(#F4EBDE, transparent)' }} />
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 248, height: 40, background: 'linear-gradient(#F6ECE1, transparent)' }} />
   </AbsoluteFill>
 );
 const StepTearKo: React.FC = () => (
-  <StepTear from={<Ground color={WHITE} light={false} />} to={sky} at={AT} words={['천천히', '걸으면', '보이는', '골목']} style={say(116, '#B5482F')} ink="#B5482F" inkTo="#10263A" y={150} />
+  <StepTear from={<Ground color={WHITE} light={false} />} to={sky} at={AT} words={['적어', '두면', '남는', '하루']} style={say(116, '#B5482F')} ink="#B5482F" inkTo="#10263A" y={150} />
 );
 
 /** Composition id = the piece's kebab-case name; `at` = the turn's first frame; `dur` = the demo's length in frames. */

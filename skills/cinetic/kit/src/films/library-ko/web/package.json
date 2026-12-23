@@ -1,0 +1,7 @@
+{
+  "name": "cinetic-web-turns",
+  "private": true,
+  "type": "module",
+  "description": "Builds pieces of the library as browser scripts that need neither React nor Remotion",
+  "devDependencies": { "esbuild": "0.28.1", "preact": "10.27.2" }
+}

@@ -273,7 +273,7 @@ const CollapsePillKo: React.FC = () => {
 // the line sits on open sky: the picture is laid lower and its own sky colour fills the top
 const sky = (
   <AbsoluteFill style={{ background: '#F6ECE1' }}>
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 250, height: 1080 }}><Pic src="flat" /></div>
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 250, height: 1280 }}><Pic src="flat" /></div>
     <div style={{ position: 'absolute', left: 0, right: 0, top: 248, height: 40, background: 'linear-gradient(#F6ECE1, transparent)' }} />
   </AbsoluteFill>
 );
